@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Master Your Knowledge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">🎯 QuizMaster</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <button class="nav-btn" onclick="openLoginModal()">Login</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <h1>Master Your Knowledge with QuizMaster</h1>
+            <p>Challenge yourself, learn continuously, and climb the leaderboard. Test your expertise across hundreds of topics and categories.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="openSignupModal()">Start Taking Quizzes</button>
+                <button class="btn-secondary" onclick="scrollToSection('categories')">Explore Categories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10,000+</div>
+                    <div class="stat-label">Active Users</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Quiz Questions</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Categories</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.9★</div>
+                    <div class="stat-label">User Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose QuizMaster?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Diverse Content</h3>
+                    <p>Explore quizzes across science, history, technology, arts, and more. Something for everyone!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Leaderboards</h3>
+                    <p>Compete with friends and users worldwide. Earn badges and climb to the top!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Performance Analytics</h3>
+                    <p>Track your progress with detailed statistics and identify areas for improvement.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Quick & Easy</h3>
+                    <p>Take quizzes anytime, anywhere. Perfect for learning on the go!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Beautiful Interface</h3>
+                    <p>Enjoy a seamless and intuitive user experience across all devices.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Private</h3>
+                    <p>Your data is encrypted and protected. Privacy is our priority.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Popular Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card" onclick="selectCategory('Science')">
+                    <h3>🔬 Science</h3>
+                    <p>Explore quizzes on biology, physics, chemistry, and more.</p>
+                    <div class="quiz-count">127 Quizzes</div>
+                </div>
+                <div class="category-card" onclick="selectCategory('History')">
+                    <h3>📜 History</h3>
+                    <p>Test your knowledge about world history and historical events.</p>
+                    <div class="quiz-count">95 Quizzes</div>
+                </div>
+                <div class="category-card" onclick="selectCategory('Technology')">
+                    <h3>💻 Technology</h3>
+                    <p>Quiz on programming, AI, web development, and IT trends.</p>
+                    <div class="quiz-count">156 Quizzes</div>
+                </div>
+                <div class="category-card" onclick="selectCategory('Geography')">
+                    <h3>🌍 Geography</h3>
+                    <p>Challenge yourself with geography and capitals knowledge.</p>
+                    <div class="quiz-count">84 Quizzes</div>
+                </div>
+                <div class="category-card" onclick="selectCategory('Arts & Culture')">
+                    <h3>🎭 Arts & Culture</h3>
+                    <p>Discover quizzes on music, movies, literature, and art.</p>
+                    <div class="quiz-count">112 Quizzes</div>
+                </div>
+                <div class="category-card" onclick="selectCategory('Sports')">
+                    <h3>⚽ Sports</h3>
+                    <p>Test your sports knowledge and become a sports expert!</p>
+                    <div class="quiz-count">143 Quizzes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="about">
+        <div class="container">
+            <h2>Ready to Challenge Yourself?</h2>
+            <p>Join thousands of learners who are mastering their knowledge with QuizMaster today!</p>
+            <button class="btn-primary" onclick="openSignupModal()">Get Started Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>QuizMaster</h4>
+                <p>Empowering learners worldwide through interactive quizzes and knowledge challenges.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 QuizMaster. All rights reserved. | Designed with ❤️ for learners</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <h2>Login to QuizMaster</h2>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="modal-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSignupModal()">&times;</span>
+            <h2>Create Your Account</h2>
+            <form onsubmit="handleSignup(event)">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email Address</label>
+                    <input type="email" id="signupEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupCategory">Preferred Category</label>
+                    <select id="signupCategory" required>
+                        <option value="">Select a category</option>
+                        <option value="Science">Science</option>
+                        <option value="History">History</option>
+                        <option value="Technology">Technology</option>
+                        <option value="Geography">Geography</option>
+                        <option value="Arts & Culture">Arts & Culture</option>
+                        <option value="Sports">Sports</option>
+                    </select>
+                </div>
+                <button type="submit" class="modal-btn">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Quiz Dashboard (Hidden initially) -->
+    <div id="quizDashboard" class="quiz-dashboard" style="display: none;">
+        <nav>
+            <div class="nav-container">
+                <div class="logo">🎯 QuizMaster</div>
+                <div class="user-info">
+                    <span id="userName"></span>
+                    <button class="nav-btn" onclick="logout()">Logout</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Quiz Container -->
+        <div id="quizContainer" style="display: none;" class="quiz-container">
+            <div class="quiz-header">
+                <div class="quiz-header-top">
+                    <h2 id="quizTitle"></h2>
+                    <div class="timer-display">
+                        <div class="timer-circle">
+                            <svg class="timer-svg" viewBox="0 0 100 100">
+                                <circle class="timer-background" cx="50" cy="50" r="45"></circle>
+                                <circle class="timer-progress" cx="50" cy="50" r="45"></circle>
+                            </svg>
+                            <div class="timer-text">
+                                <span id="timerValue" class="timer-value">60</span>
+                                <span class="timer-label">sec</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="quiz-progress">
+                    <span id="questionNumber"></span> / <span id="totalQuestions"></span>
+                </div>
+            </div>
+            <div class="quiz-content">
+                <div id="questionContainer" class="question-container">
+                    <p id="questionText"></p>
+                    <div id="optionsContainer" class="options-container"></div>
+                </div>
+                <button id="nextBtn" class="btn-primary" onclick="nextQuestion()" style="margin-top: 2rem; width: 100%;">Next Question</button>
+            </div>
+        </div>
+
+        <!-- Quiz Results -->
+        <div id="resultsContainer" style="display: none;" class="results-container">
+            <div class="results-content">
+                <h2>Quiz Completed! 🎉</h2>
+                <div class="result-stats">
+                    <div class="stat-box">
+                        <div class="stat-value" id="scorePercentage"></div>
+                        <div class="stat-label">Your Score</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value" id="correctAnswers"></div>
+                        <div class="stat-label">Correct Answers</div>
+                    </div>
+                </div>
+                <div class="performance-message" id="performanceMessage"></div>
+                <button class="btn-primary" onclick="goBackToDashboard()" style="width: 100%; margin-top: 2rem;">Back to Dashboard</button>
+            </div>
+        </div>
+
+        <!-- Dashboard View -->
+        <div id="dashboardView" class="dashboard-view">
+            <div class="container">
+                <h2>Select a Quiz Category</h2>
+                <div class="dashboard-categories">
+                    <div class="category-option" onclick="startQuiz('Science')">
+                        <h3>🔬 Science Quiz</h3>
+                        <p>10 Questions</p>
+                    </div>
+                    <div class="category-option" onclick="startQuiz('History')">
+                        <h3>📜 History Quiz</h3>
+                        <p>10 Questions</p>
+                    </div>
+                    <div class="category-option" onclick="startQuiz('Technology')">
+                        <h3>💻 Technology Quiz</h3>
+                        <p>10 Questions</p>
+                    </div>
+                    <div class="category-option" onclick="startQuiz('Geography')">
+                        <h3>🌍 Geography Quiz</h3>
+                        <p>10 Questions</p>
+                    </div>
+                    <div class="category-option" onclick="startQuiz('Arts & Culture')">
+                        <h3>🎭 Arts & Culture Quiz</h3>
+                        <p>10 Questions</p>
+                    </div>
+                    <div class="category-option" onclick="startQuiz('Sports')">
+                        <h3>⚽ Sports Quiz</h3>
+                        <p>10 Questions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
